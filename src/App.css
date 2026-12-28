@@ -1358,3 +1358,436 @@ body {
   font-weight: 600;
   margin: 15px 0;
 }
+
+/* =========================================
+   BOOKNEST - COMPLETE RESPONSIVE DESIGN
+========================================= */
+
+/* TABLETS */
+@media screen and (max-width: 900px) {
+
+  /* NAVBAR */
+  .navbar {
+    padding: 18px 4%;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 65px 6%;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  /* ABOUT */
+  .about-section {
+    padding: 65px 6%;
+    gap: 30px;
+  }
+
+  .about-highlight {
+    min-width: 220px;
+  }
+
+  /* BOOKS */
+  .books-section {
+    padding: 65px 5%;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE PHONES
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+  /* GENERAL */
+  body {
+    overflow-x: hidden;
+  }
+
+  #root {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    height: auto;
+    padding: 18px 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .logo {
+    font-size: 21px;
+    letter-spacing: 1px;
+  }
+
+  .join-btn {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+
+  .nav-links {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 22px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 8px 0;
+    scrollbar-width: none;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+
+  /* HERO SECTION */
+  .hero {
+    min-height: 350px;
+    padding: 55px 22px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+    line-height: 1.3;
+    max-width: 100%;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero button {
+    padding: 13px 25px;
+  }
+
+  .hero::before,
+  .hero::after {
+    display: none;
+  }
+
+
+  /* ABOUT SECTION */
+  .about-section {
+    padding: 55px 22px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+  }
+
+  .about-content {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .about-content h2 {
+    font-size: 29px;
+  }
+
+  .about-content > p:not(.section-subtitle) {
+    font-size: 14px;
+  }
+
+  .about-highlight {
+    width: 100%;
+    min-width: 0;
+    padding: 35px 20px;
+  }
+
+
+  /* BOOKS SECTION */
+  .books-section {
+    padding: 55px 16px;
+  }
+
+  .books-heading {
+    margin-bottom: 30px;
+  }
+
+  .books-heading h2 {
+    font-size: 29px;
+  }
+
+  .books-heading p {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+
+  /* STATISTICS */
+  .book-statistics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+    padding: 0;
+    margin: 25px auto;
+  }
+
+  .stat-card {
+    padding: 18px 5px;
+  }
+
+  .stat-card h3 {
+    font-size: 25px;
+  }
+
+  .stat-card p {
+    font-size: 10px;
+  }
+
+
+  /* ADD BOOK */
+  .add-book-section {
+    width: 100%;
+    padding: 0;
+  }
+
+  .add-book-form {
+    padding: 18px;
+  }
+
+
+  /* SEARCH */
+  .book-search {
+    width: 100%;
+    padding: 0;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .book-search input,
+  .book-search button {
+    width: 100%;
+    min-width: 0;
+    font-size: 13px;
+  }
+
+
+  /* CATEGORY FILTERS */
+  .category-filters,
+  .status-filters {
+    justify-content: flex-start;
+    gap: 9px;
+    padding: 0;
+  }
+
+  .category-filters button,
+  .status-filters button {
+    padding: 9px 14px;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+
+
+  /* SORTING */
+  .book-sort {
+    justify-content: space-between;
+    padding: 0;
+    gap: 8px;
+  }
+
+  .book-sort label {
+    font-size: 13px;
+  }
+
+  .book-sort select {
+    max-width: 60%;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+
+  /* BOOK GRID */
+  .book-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin: 25px auto;
+    width: 100%;
+  }
+
+  .book-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .book-cover {
+    height: 230px;
+  }
+
+  .book-cover img {
+    max-width: 100%;
+    max-height: 210px;
+    object-fit: contain;
+  }
+
+  .book-info {
+    padding: 18px;
+  }
+
+  .book-info h3 {
+    font-size: 19px;
+  }
+
+  .book-info p {
+    font-size: 14px;
+  }
+
+  .book-info .book-btn {
+    width: 100%;
+  }
+
+
+  /* BOOK MESSAGES */
+  .book-message {
+    width: 100%;
+    padding: 12px;
+    font-size: 13px;
+    gap: 10px;
+  }
+
+
+  /* DETAILS MODAL */
+  .modal-overlay {
+    padding: 10px;
+    align-items: center;
+  }
+
+  .book-modal {
+    width: 100%;
+    max-width: 100%;
+    max-height: 90dvh;
+    overflow-y: auto;
+    padding: 25px 18px;
+    border-radius: 12px;
+  }
+
+  .book-modal h2 {
+    font-size: 23px;
+    padding: 0 15px;
+  }
+
+  .book-modal > p {
+    font-size: 13px;
+  }
+
+  .modal-book-image {
+    max-width: 120px;
+    max-height: 165px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .modal-close {
+    top: 8px;
+    right: 12px;
+    font-size: 27px;
+  }
+
+
+  /* BORROW FORM */
+  .borrow-form {
+    padding: 15px;
+  }
+
+  .borrow-form h3 {
+    font-size: 21px;
+  }
+
+  .borrow-form input {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  .borrow-agreement label {
+    font-size: 12px;
+  }
+
+
+  /* RETURN SECTION */
+  .return-section {
+    padding: 15px;
+  }
+
+
+  /* PAGINATION */
+  .pagination {
+    gap: 10px;
+    margin: 30px auto;
+  }
+
+  .pagination button {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+
+  .pagination span {
+    font-size: 12px;
+  }
+
+}
+
+
+/* EXTRA SMALL PHONES */
+@media screen and (max-width: 360px) {
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .join-btn {
+    padding: 8px 11px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .stat-card h3 {
+    font-size: 21px;
+  }
+
+  .stat-card p {
+    font-size: 9px;
+  }
+
+  .book-modal {
+    padding: 22px 14px;
+  }
+
+}
