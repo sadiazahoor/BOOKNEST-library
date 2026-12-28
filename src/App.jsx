@@ -1,5 +1,5 @@
 import Navbar from "./components/Navbar";
-import About from "./components/About";
+import About from "./components/about";
 import Books from "./components/Books";
 import "./App.css";
 
