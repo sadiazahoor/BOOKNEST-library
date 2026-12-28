@@ -1,16 +1,79 @@
-# React + Vite
+# 📚 BOOKNEST – Library Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Your World of Books.**
 
-Currently, two official plugins are available:
+BOOKNEST is a modern, responsive digital library management application built with React.js. It provides an interactive platform where users can explore books, search collections, view book details, and manage borrowing and returning.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 📖 Browse a collection of books.
+- 🔍 Search books by title and author.
+- 🏷️ Filter books by category and availability.
+- ↕️ Sort books.
+- 📚 View detailed book information.
+- 📥 Borrow books with borrower information.
+- 📤 Return borrowed books.
+- ➕ Add new books.
+- 🗑️ Delete books.
+- 📊 View library statistics.
+- 📄 Pagination for book collections.
+- 💾 Local Storage for data persistence.
+- 📱 Responsive user interface.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Git & GitHub
+- Browser Local Storage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎨 Design
+
+BOOKNEST features a modern Rose Luxury design with a clean interface, elegant typography, and responsive layouts.
+
+## 🚀 Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/sadiazahoor/BOOKNEST-library.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd BOOKNEST-library
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 👩‍💻 Developer
+
+**Sadia Zahoor**
+
+Computer Science Student | React Developer
+
+GitHub: https://github.com/sadiazahoor
+
+## 📌 Project Status
+
+Frontend development completed. Backend integration with Java Spring Boot and PostgreSQL is planned for a future version.
+
+---
+
+**BOOKNEST – Your World of Books.** 📚
